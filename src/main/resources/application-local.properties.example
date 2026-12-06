@@ -1,0 +1,10 @@
+# Copy this file to application-local.properties and fill in your local credentials.
+# application-local.properties is listed in .gitignore so secrets are never committed.
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/cinema_reservation
+spring.datasource.username=postgres
+spring.datasource.password=CHANGE_ME_LOCAL_DB_PASSWORD
+
+# Use a strong random key (at least 32 characters for HS256)
+app.jwt.secret=CHANGE_ME_LOCAL_JWT_SECRET_AT_LEAST_32_CHARS_LONG
+app.jwt.expiration-ms=3600000
